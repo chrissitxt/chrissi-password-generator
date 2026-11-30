@@ -10,7 +10,7 @@ Generates random passwords entirely in the browser using `crypto.getRandomValues
 
 - Adjustable length, 8 to 24 characters
 - Toggle uppercase, lowercase, numbers, and symbols independently
-- Exclude visually similar characters (l, 1, o, 0)
+- Exclude visually similar characters (l, I, 1, o, O, 0)
 - Strength indicator based on the actual character pool and length
 
 ## How it works
